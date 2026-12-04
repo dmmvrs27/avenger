@@ -1,1 +1,1 @@
-window.AVENGER_CONFIG = {clientId:"ВСТАВЬ_CLIENT_ID",spreadsheetId:"1xcKhpy8JAX1nxeUrLOMy0r-_pFsbPMX-jz_7PagxIVc",sheets:["Квенты новые","Квенты животные"],gids:[1297031526,597120770]};
+window.AVENGER_CONFIG = {clientId:"158316027289-v0i8q0eto4rkq9apgv2a2l26mbvu02fk.apps.googleusercontent.com",spreadsheetId:"1xcKhpy8JAX1nxeUrLOMy0r-_pFsbPMX-jz_7PagxIVc",sheets:["Квенты новые","Квенты животные"],gids:[1297031526,597120770]};
